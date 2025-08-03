@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there, I'm Simon, loving to discover new things in software design 👋
+
+This GitHub profile is used for many private, but also some public (software) projects of me.
+
+- 🔭 I’m currently working on secret private projects...
+- 🌱 I’m currently learning OpenGL, game development and server administration
+- I'm from Germany and love to write in English, but not to speak...
+- 💬 Ask me about: anything! I will always have an opinion, but not necessary enough knowledge for helpful comments... 😉
 
 <!--
 **Simix2017/Simix2017** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
