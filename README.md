@@ -23,7 +23,10 @@ For myself, I feel familiar with the following technologies:
   - Cause it's the best and only operating system kernel in the world 😉!
   - (So I hate everything you can look through...)
   - I like consoles and system administration
+  - (but I also like GUIs...)
 - Docker/Podman/OCI container images
+- Docker Compose
+- OpenShift (basic knowledge)
 - Jenkins (basic knowledge)
 - GitHub Actions (basic knowledge)
 
