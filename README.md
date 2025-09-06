@@ -1,13 +1,25 @@
-## Hi there, I'm Simon, loving to discover new things in software design 👋
+## Hi there, I'm Simon (Kerstan) 👋
 
 This GitHub profile is used for many private, but also some public (software) projects of me.
 
-- 🔭 I’m currently working on secret private projects...
+- 🔭 I’m currently working on
+  - Basic cloud software and the required infrastructure
+  - secret private projects...
 - 🌱 I’m currently learning OpenGL, game development and server administration
 - I'm from Germany and love to write in English, but not to speak...
 - 💬 Ask me about: anything! I will always have an opinion, but not necessary enough knowledge for helpful comments... 😉
 - You should know that there is an existing implementation and technology for almost everything but the cool guys write five different proprietary implementations!
   - You ask why? Because why not?! It's just fun 😂!
+
+### My education
+
+- 2025: Bachelor of Science (B. Sc.) in Business Informatics (at [Hochschule Weserbergland](https://www.hsw-hameln.de/))
+- 2022: University-entrance diploma acquired at a secondary school in Germany (at [Richard-von-Weizsäcker-Berufskolleg Dülmen/Lüdinghausen](https://www.rvw-berufskolleg.de/))
+
+### My professional experience
+
+- 2025-now: Software engineer (mostly fullstack web development) (at [Atruvia AG](https://www.atruvia.de/))
+- 2022-2025: Dual course of study as software engineer (at [Atruvia AG](https://www.atruvia.de/))
 
 ### My technologies
 
@@ -27,15 +39,21 @@ For myself, I feel familiar with the following technologies:
 - Docker/Podman/OCI container images
 - Docker Compose
 - OpenShift (basic knowledge)
+- Vault (basic knowledge)
 - Jenkins (basic knowledge)
 - GitHub Actions (basic knowledge)
 
-### My education
+Also there are some technologies I've learned a bit (I've never really created something useful with it 😉):
 
-- 2025: Bachelor of Science (B. Sc.) in Business Informatics (at [Hochschule Weserbergland](https://www.hsw-hameln.de/))
-- 2022: University-entrance diploma acquired at a secondary school in Germany (at [Richard-von-Weizsäcker-Berufskolleg Dülmen/Lüdinghausen](https://www.rvw-berufskolleg.de/))
+- C/C++
+- Python 2 (sic!)
+- Vala
+- PHP
 
-### My professional experience
+### My public projects
 
-- 2025-now: Software engineer (mostly fullstack web development) (at [Atruvia AG](https://www.atruvia.de/))
-- 2022-2025: Dual course of study as software engineer (at [Atruvia AG](https://www.atruvia.de/))
+#### [Simon Kerstan EE Express](https://github.com/Simix2017/simon-kerstan-ee-express)
+
+> A lightweight and minimal Jakarta EE runtime for Java
+
+One of my current projects (started in August 2025) is a Jakarta EE framework for developing Java (mostly server) applications. It is built as the base for another project that is currently secret...
