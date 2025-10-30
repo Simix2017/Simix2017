@@ -54,8 +54,15 @@ Also there are some technologies I've learned a bit (I've never really created s
 
 ### My public projects
 
+*Currently, there are no public projects*
+
+### My archived (public) projects
+
 #### [Simon Kerstan EE Express](https://github.com/Simix2017/simon-kerstan-ee-express)
+
+*Archived in October 2025 due to new projects and underestimated complexity.*
 
 > A lightweight and minimal Jakarta EE runtime for Java
 
-One of my current projects (started in August 2025) is a Jakarta EE framework for developing Java (mostly server) applications. It is built as the base for another project that is currently secret...
+One of my first public projects (started in August 2025) was a Jakarta EE framework for developing Java (mostly server) applications.
+It was built as the base for another project that was secret at the time and will never be built as planned...
