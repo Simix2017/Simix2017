@@ -3,13 +3,10 @@
 This GitHub profile is used for many private, but also some public (software) projects of me.
 
 - 🔭 I’m currently working on
-  - Basic cloud software and the required infrastructure
+  - Basic cloud software and the required infrastructure (more concrete: a self-made home server application)
   - secret private projects...
-- 🌱 I’m currently learning Rust, OpenGL, game development and server administration
-- I'm from Germany and love to write in English, but not to speak...
+- 🌱 I’m currently learning OpenGL and game development (if I have time for it)
 - 💬 Ask me about: anything! I will always have an opinion, but not necessary enough knowledge for helpful comments... 😉
-- You should know that there is an existing implementation and technology for almost everything but the cool guys write five different proprietary implementations!
-  - You ask why? Because why not?! It's just fun 😂!
 
 ### My education
 
@@ -43,6 +40,9 @@ For myself, I feel familiar with the following technologies:
 - Jenkins (basic knowledge)
 - GitHub Actions (basic knowledge)
 - Bash / Unix shell scripts (basic knowledge)
+- Rust (basic knowledge)
+  - Linux system programming
+  - "For everything Java cannot do" or anything that should be native
 
 Also there are some technologies I've learned a bit (I've never really created something useful with it 😉):
 
